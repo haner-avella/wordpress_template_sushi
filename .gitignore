@@ -1,0 +1,31 @@
+# WordPress core and directories
+wordpress/
+
+# Except for our custom theme
+!wordpress/wp-content/
+!wordpress/wp-content/themes/
+!wordpress/wp-content/themes/my-first-theme/
+!wordpress/wp-content/themes/my-first-theme/**
+
+# Database
+db_data/
+wordpress_data/
+
+# Environment files
+.env
+.env.local
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules (if using build tools)
+node_modules/
