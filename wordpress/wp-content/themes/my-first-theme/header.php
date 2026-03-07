@@ -48,37 +48,41 @@
     <!-- SITE HEADER -->
     <header class="site-header">
         <div class="container">
-            <div class="site-title-wrapper">
-                <h1 class="site-title">
-                    <a href="<?php echo esc_url(home_url('/')); ?>">
-                        <?php bloginfo('name'); ?>
-                    </a>
-                </h1>
-                <p class="site-description">
-                    <?php bloginfo('description'); ?>
-                </p>
-            </div>
+            <!-- Header top: title and nav side-by-side -->
+            <div class="site-header-top">
+                <!-- SITE TITLE AND DESCRIPTION -->
+                <div class="site-title-wrapper">
+                    <h1 class="site-title">
+                        <a href="<?php echo esc_url(home_url('/')); ?>">
+                            <?php bloginfo('name'); ?>
+                        </a>
+                    </h1>
+                    <p class="site-description">
+                        <?php bloginfo('description'); ?>
+                    </p>
+                </div>
 
-            <!-- PRIMARY NAVIGATION MENU -->
-            <nav class="primary-menu">
-                <?php
-                /**
-                 * wp_nav_menu() displays a registered menu.
-                 *
-                 * 'theme_location' => 'primary'
-                 *   This matches the 'primary' menu location we registered in functions.php.
-                 *   Users assign their menu to this location in WordPress admin.
-                 *
-                 * 'fallback_cb' => 'wp_page_menu'
-                 *   If no menu is assigned, show a fallback menu of pages instead.
-                 */
-                wp_nav_menu(array(
-                    'theme_location' => 'primary',
-                    'menu_class'     => 'nav-menu',
-                    'fallback_cb'    => 'wp_page_menu',
-                ));
-                ?>
-            </nav><!-- .primary-menu -->
+                <!-- PRIMARY NAVIGATION MENU -->
+                <nav class="primary-menu">
+                    <?php
+                    /**
+                     * wp_nav_menu() displays a registered menu.
+                     *
+                     * 'theme_location' => 'primary'
+                     *   This matches the 'primary' menu location we registered in functions.php.
+                     *   Users assign their menu to this location in WordPress admin.
+                     *
+                     * 'fallback_cb' => 'wp_page_menu'
+                     *   If no menu is assigned, show a fallback menu of pages instead.
+                     */
+                    wp_nav_menu(array(
+                        'theme_location' => 'primary',
+                        'menu_class'     => 'nav-menu',
+                        'fallback_cb'    => 'wp_page_menu',
+                    ));
+                    ?>
+                </nav><!-- .primary-menu -->
+            </div><!-- .site-header-top -->
         </div><!-- .container -->
     </header><!-- .site-header -->
 

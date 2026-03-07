@@ -83,6 +83,18 @@ header {
     padding: 1.5em 0;
 }
 
+/* Layout header with title on left, nav on right */
+.site-header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2em;
+}
+
+.site-title-wrapper {
+    flex: 0 1 auto;
+}
+
 .site-title {
     font-size: 1.5em;
     margin-bottom: 0.5em;
@@ -92,22 +104,43 @@ header {
     color: #222;
 }
 
+.primary-menu {
+    flex: 0 0 auto;
+    margin-left: auto;
+}
+
 nav {
-    margin-top: 1em;
+    margin-top: 0;
 }
 
+/* Make menu wrapper flex (WordPress wraps menu in a div) */
+nav > div {
+    display: flex !important;
+}
+
+/* Make ALL menu lists display horizontally */
 nav ul {
-    list-style: none;
+    list-style: none !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 1.5em !important;
+    margin: 0 !important;
+    padding: 0 !important;
 }
 
+/* Target all nav list items */
 nav li {
-    display: inline-block;
-    margin-right: 1.5em;
+    display: block !important;
+    margin: 0 !important;
+    list-style: none !important;
 }
 
+/* Menu links */
 nav a {
     color: #333;
     font-weight: 500;
+    display: inline-block;
+    padding: 0.5em 0;
 }
 
 /* ==============================================
