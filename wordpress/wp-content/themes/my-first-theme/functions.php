@@ -77,5 +77,50 @@ register_nav_menus(array(
 ));
 
 // ======================================================
+// 4. CUSTOMIZE THEME SETTINGS (Theme Customizer)
+// ======================================================
+
+/**
+ * Register customizer settings for CTA button.
+ * Allows users to change button text and URL from Appearance → Customize.
+ */
+add_action('customize_register', function($wp_customize) {
+    // Add a new section for button settings
+    $wp_customize->add_section('vegusnath_cta_button', array(
+        'title'       => __('CTA Button', 'my-first-theme'),
+        'description' => __('Configure the call-to-action button in the header', 'my-first-theme'),
+        'priority'    => 120,
+    ));
+
+    // Add setting for button text
+    $wp_customize->add_setting('vegusnath_cta_button_text', array(
+        'default'           => __('Get Started', 'my-first-theme'),
+        'sanitize_callback' => 'sanitize_text_field',
+    ));
+
+    // Add control for button text
+    $wp_customize->add_control('vegusnath_cta_button_text', array(
+        'label'    => __('Button Text', 'my-first-theme'),
+        'section'  => 'vegusnath_cta_button',
+        'type'     => 'text',
+        'priority' => 10,
+    ));
+
+    // Add setting for button URL
+    $wp_customize->add_setting('vegusnath_cta_button_url', array(
+        'default'           => '#',
+        'sanitize_callback' => 'esc_url',
+    ));
+
+    // Add control for button URL
+    $wp_customize->add_control('vegusnath_cta_button_url', array(
+        'label'    => __('Button URL', 'my-first-theme'),
+        'section'  => 'vegusnath_cta_button',
+        'type'     => 'url',
+        'priority' => 20,
+    ));
+});
+
+// ======================================================
 // END OF THEME SETUP
 // ======================================================

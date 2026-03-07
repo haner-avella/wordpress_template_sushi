@@ -81,7 +81,13 @@
                 </nav><!-- .primary-menu -->
 
                 <!-- ACTION BUTTON -->
-                <a href="#" class="cta-button">Get Started</a>
+                <?php
+                $cta_text = get_theme_mod('vegusnath_cta_button_text', __('Get Started', 'my-first-theme'));
+                $cta_url = get_theme_mod('vegusnath_cta_button_url', '#');
+                ?>
+                <a href="<?php echo esc_url($cta_url); ?>" class="cta-button">
+                    <?php echo esc_html($cta_text); ?>
+                </a>
             </div><!-- .site-header-top -->
         </div><!-- .container -->
     </header><!-- .site-header -->
