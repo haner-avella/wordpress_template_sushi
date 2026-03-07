@@ -54,7 +54,7 @@
                 <div class="site-title-wrapper">
                     <a href="<?php echo esc_url(home_url('/')); ?>" class="site-logo-link">
                         <img
-                            src="<?php echo esc_url(get_template_directory_uri() . '/vegusnath.png'); ?>"
+                            src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/vegusnath.png'); ?>"
                             alt="<?php echo esc_attr(bloginfo('name')); ?>"
                             class="site-logo"
                         >
