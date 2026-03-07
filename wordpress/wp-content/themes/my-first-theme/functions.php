@@ -81,11 +81,37 @@ register_nav_menus(array(
 // ======================================================
 
 /**
- * Register customizer settings for CTA button.
- * Allows users to change button text and URL from Appearance → Customize.
+ * Register customizer settings for theme elements.
+ * Allows users to customize logo, button text, and button URL from Appearance → Customize.
  */
 add_action('customize_register', function($wp_customize) {
-    // Add a new section for button settings
+    // ===== LOGO SECTION =====
+    $wp_customize->add_section('vegusnath_logo', array(
+        'title'       => __('Logo', 'my-first-theme'),
+        'description' => __('Configure the site logo', 'my-first-theme'),
+        'priority'    => 30,
+    ));
+
+    // Add setting for logo image
+    $wp_customize->add_setting('vegusnath_logo_image', array(
+        'default'           => get_template_directory_uri() . '/assets/images/vegusnath.png',
+        'sanitize_callback' => 'esc_url',
+    ));
+
+    // Add control for logo image (image uploader)
+    $wp_customize->add_control(
+        new WP_Customize_Image_Control(
+            $wp_customize,
+            'vegusnath_logo_image',
+            array(
+                'label'       => __('Logo Image', 'my-first-theme'),
+                'section'     => 'vegusnath_logo',
+                'priority'    => 10,
+            )
+        )
+    );
+
+    // ===== CTA BUTTON SECTION =====
     $wp_customize->add_section('vegusnath_cta_button', array(
         'title'       => __('CTA Button', 'my-first-theme'),
         'description' => __('Configure the call-to-action button in the header', 'my-first-theme'),
