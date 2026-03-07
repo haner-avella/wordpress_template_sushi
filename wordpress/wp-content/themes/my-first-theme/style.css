@@ -83,19 +83,11 @@ header {
     padding: 0.75em 0;
 }
 
-/* Layout header with title on left, nav on right */
+/* Layout header: logo, nav, button on one line */
 .site-header-top {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 2em;
-}
-
-.site-title-wrapper {
-    flex: 0 1 auto;
-    display: flex;
-    align-items: center;
-    gap: 1em;
+    gap: 1.5em;
 }
 
 /* Logo image and link styling */
@@ -126,7 +118,6 @@ header {
 
 .primary-menu {
     flex: 0 0 auto;
-    margin-left: auto;
 }
 
 nav {
@@ -161,6 +152,25 @@ nav a {
     font-weight: 500;
     display: inline-block;
     padding: 0.5em 0;
+}
+
+/* Call-to-action button */
+.cta-button {
+    background-color: #0073aa;
+    color: #fff;
+    padding: 0.75em 1.5em;
+    border-radius: 4px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+    margin-left: auto;
+}
+
+.cta-button:hover {
+    background-color: #005a87;
+    text-decoration: none;
 }
 
 /* ==============================================

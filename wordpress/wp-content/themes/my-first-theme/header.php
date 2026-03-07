@@ -48,21 +48,16 @@
     <!-- SITE HEADER -->
     <header class="site-header">
         <div class="container">
-            <!-- Header top: title and nav side-by-side -->
+            <!-- Header top: logo, nav, and action button on one line -->
             <div class="site-header-top">
-                <!-- SITE TITLE AND DESCRIPTION -->
-                <div class="site-title-wrapper">
-                    <a href="<?php echo esc_url(home_url('/')); ?>" class="site-logo-link">
-                        <img
-                            src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/vegusnath.png'); ?>"
-                            alt="<?php echo esc_attr(bloginfo('name')); ?>"
-                            class="site-logo"
-                        >
-                    </a>
-                    <p class="site-description">
-                        <?php bloginfo('description'); ?>
-                    </p>
-                </div>
+                <!-- SITE LOGO -->
+                <a href="<?php echo esc_url(home_url('/')); ?>" class="site-logo-link">
+                    <img
+                        src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/vegusnath.png'); ?>"
+                        alt="<?php echo esc_attr(bloginfo('name')); ?>"
+                        class="site-logo"
+                    >
+                </a>
 
                 <!-- PRIMARY NAVIGATION MENU -->
                 <nav class="primary-menu">
@@ -84,6 +79,9 @@
                     ));
                     ?>
                 </nav><!-- .primary-menu -->
+
+                <!-- ACTION BUTTON -->
+                <a href="#" class="cta-button">Get Started</a>
             </div><!-- .site-header-top -->
         </div><!-- .container -->
     </header><!-- .site-header -->
