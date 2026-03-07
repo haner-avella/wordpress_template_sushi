@@ -80,7 +80,7 @@ header {
 }
 
 .site-header {
-    padding: 1.5em 0;
+    padding: 0.75em 0;
 }
 
 /* Layout header with title on left, nav on right */
@@ -109,7 +109,7 @@ header {
 }
 
 .site-logo {
-    max-height: 48px;
+    max-height: 125px;
     width: auto;
     height: auto;
     display: block;
