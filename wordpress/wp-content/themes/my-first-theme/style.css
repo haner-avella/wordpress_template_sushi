@@ -173,6 +173,130 @@ nav a {
     text-decoration: none;
 }
 
+/* Mobile menu toggle button (hamburger) */
+.mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    gap: 0.35em;
+    margin: 0 1em 0 auto;
+}
+
+.mobile-menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    transition: all 0.3s ease;
+}
+
+/* Menu active state (when open) */
+.mobile-menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(10px, 10px);
+}
+
+.mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* ==============================================
+   RESPONSIVE DESIGN (Mobile & Tablet)
+   ============================================== */
+
+/* Tablets and smaller (768px and below) */
+@media (max-width: 768px) {
+    /* Show hamburger menu */
+    .mobile-menu-toggle {
+        display: flex;
+    }
+
+    /* Header layout changes */
+    .site-header-top {
+        flex-wrap: wrap;
+    }
+
+    /* Hide menu by default on mobile */
+    .primary-menu {
+        display: none;
+        width: 100%;
+        order: 3;
+    }
+
+    /* Show menu when active */
+    .primary-menu.active {
+        display: block;
+    }
+
+    /* Mobile menu styling */
+    .primary-menu nav > div {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    nav ul {
+        flex-direction: column !important;
+        gap: 0 !important;
+    }
+
+    nav li {
+        margin-bottom: 0.5em !important;
+    }
+
+    nav a {
+        padding: 0.75em 0 !important;
+        display: block !important;
+    }
+
+    /* Button adjustment on mobile */
+    .cta-button {
+        margin-left: 0;
+        margin-top: 1em;
+        width: 100%;
+        text-align: center;
+        order: 4;
+    }
+
+    /* Reduce logo size on mobile */
+    .site-logo {
+        max-height: 80px;
+    }
+
+    /* Reduce header padding on mobile */
+    .site-header {
+        padding: 0.5em 0;
+    }
+}
+
+/* Phones (480px and below) */
+@media (max-width: 480px) {
+    .site-header-top {
+        gap: 0.75em;
+    }
+
+    /* Very small logo on phone */
+    .site-logo {
+        max-height: 60px;
+    }
+
+    /* Smaller button on phone */
+    .cta-button {
+        padding: 0.6em 1em;
+        font-size: 0.9em;
+    }
+
+    /* Reduce header padding on phone */
+    .site-header {
+        padding: 0.4em 0;
+    }
+}
+
 /* ==============================================
    Main Content
    ============================================== */

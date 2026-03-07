@@ -29,6 +29,15 @@ add_action('wp_enqueue_scripts', function() {
         array(),                           // Dependencies (other stylesheets to load before this)
         wp_get_theme()->get('Version')     // Version number (cache buster — change when you update)
     );
+
+    // Load mobile menu JavaScript
+    wp_enqueue_script(
+        'my-first-theme-mobile-menu',     // Unique handle/ID for this script
+        get_template_directory_uri() . '/assets/js/mobile-menu.js', // Script URL
+        array(),                          // Dependencies
+        wp_get_theme()->get('Version'),   // Version number
+        true                              // Load in footer (true = after </body>)
+    );
 });
 
 // ======================================================

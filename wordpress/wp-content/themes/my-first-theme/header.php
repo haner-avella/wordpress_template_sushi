@@ -65,6 +65,13 @@
                     >
                 </a>
 
+                <!-- MOBILE MENU TOGGLE BUTTON (hamburger) -->
+                <button class="mobile-menu-toggle" aria-label="<?php esc_attr_e('Toggle menu', 'my-first-theme'); ?>">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
                 <!-- PRIMARY NAVIGATION MENU -->
                 <nav class="primary-menu">
                     <?php
