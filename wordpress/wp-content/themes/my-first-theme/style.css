@@ -93,6 +93,26 @@ header {
 
 .site-title-wrapper {
     flex: 0 1 auto;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Logo image and link styling */
+.site-logo-link {
+    display: inline-block;
+    transition: opacity 0.3s ease;
+}
+
+.site-logo-link:hover {
+    opacity: 0.8;
+}
+
+.site-logo {
+    max-height: 80px;
+    width: auto;
+    height: auto;
+    display: block;
 }
 
 .site-title {

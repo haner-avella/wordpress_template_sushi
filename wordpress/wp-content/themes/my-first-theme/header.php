@@ -52,11 +52,13 @@
             <div class="site-header-top">
                 <!-- SITE TITLE AND DESCRIPTION -->
                 <div class="site-title-wrapper">
-                    <h1 class="site-title">
-                        <a href="<?php echo esc_url(home_url('/')); ?>">
-                            <?php bloginfo('name'); ?>
-                        </a>
-                    </h1>
+                    <a href="<?php echo esc_url(home_url('/')); ?>" class="site-logo-link">
+                        <img
+                            src="<?php echo esc_url(get_template_directory_uri() . '/vegusnath.png'); ?>"
+                            alt="<?php echo esc_attr(bloginfo('name')); ?>"
+                            class="site-logo"
+                        >
+                    </a>
                     <p class="site-description">
                         <?php bloginfo('description'); ?>
                     </p>
